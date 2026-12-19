@@ -1,16 +1,48 @@
-## Hi there 👋
+# 👋 Hi, I'm Naguru Darbar!
 
-<!--
-**Darbar7/Darbar7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 AI/ML Enthusiast | Python Developer | Data Analytics | Cloud & DevOps
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm passionate about building real-world projects, learning new technologies, and solving problems through code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🐍 Interested in Python Programming
+- 📊 Exploring Data Analytics and Data Visualization
+- 🤖 Learning Machine Learning and Artificial Intelligence
+- ☁️ Exploring AWS and DevOps technologies
+- 🚀 Building practical projects to improve my skills
+
+## 🛠️ Skills
+
+- **Languages:** Python, SQL
+- **Data Analytics:** Pandas, NumPy, Power BI
+- **AI/ML:** Machine Learning, Deep Learning
+- **Cloud:** AWS
+- **DevOps:** Docker, Kubernetes, Jenkins, Terraform
+- **Tools:** Git, GitHub, VS Code
+
+## 🚀 Featured Projects
+
+- [DevOps Course](https://github.com/Darbar7/devops-course)
+- [Docker App](https://github.com/Darbar7/docker-app)
+- [Jenkins Shared Library](https://github.com/Darbar7/jenkins-shared-library)
+- [Kubernetes](https://github.com/Darbar7/Kubernetes)
+- [Terraform](https://github.com/Darbar7/Terraform)
+- [Python](https://github.com/Darbar7/python)
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Darbar7&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Darbar7&layout=compact&theme=tokyonight)
+
+## 🤝 Connect With Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/naguru-darbar-331a99331/)
+- 🐙 [GitHub](https://github.com/Darbar7)
+
+---
+
+⭐ Thanks for visiting my profile!
+
+**Keep Learning | Keep Building | Keep Growing 🚀**
