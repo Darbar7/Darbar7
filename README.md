@@ -1,48 +1,93 @@
-# 👋 Hi, I'm Naguru Darbar!
+# Hi, I'm Naguru Darbar 👋
 
-### 🚀 AI/ML Enthusiast | Python Developer | Data Analytics | Cloud & DevOps
+### Cloud & DevOps Engineer | AWS | Kubernetes | Docker | Terraform | CI/CD
 
-Welcome to my GitHub profile! I'm passionate about building real-world projects, learning new technologies, and solving problems through code.
+🚀 Passionate about Cloud Computing, DevOps Automation, and building scalable infrastructure.
 
-## 👨‍💻 About Me
+I am an aspiring **Cloud & DevOps Engineer** focused on learning and implementing modern cloud technologies, infrastructure automation, containerization, and CI/CD practices.
 
-- 🐍 Interested in Python Programming
-- 📊 Exploring Data Analytics and Data Visualization
-- 🤖 Learning Machine Learning and Artificial Intelligence
-- ☁️ Exploring AWS and DevOps technologies
-- 🚀 Building practical projects to improve my skills
-
-## 🛠️ Skills
-
-- **Languages:** Python, SQL
-- **Data Analytics:** Pandas, NumPy, Power BI
-- **AI/ML:** Machine Learning, Deep Learning
-- **Cloud:** AWS
-- **DevOps:** Docker, Kubernetes, Jenkins, Terraform
-- **Tools:** Git, GitHub, VS Code
-
-## 🚀 Featured Projects
-
-- [DevOps Course](https://github.com/Darbar7/devops-course)
-- [Docker App](https://github.com/Darbar7/docker-app)
-- [Jenkins Shared Library](https://github.com/Darbar7/jenkins-shared-library)
-- [Kubernetes](https://github.com/Darbar7/Kubernetes)
-- [Terraform](https://github.com/Darbar7/Terraform)
-- [Python](https://github.com/Darbar7/python)
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Darbar7&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Darbar7&layout=compact&theme=tokyonight)
-
-## 🤝 Connect With Me
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/naguru-darbar-331a99331/)
-- 🐙 [GitHub](https://github.com/Darbar7)
+I enjoy exploring new technologies, solving technical challenges, and building practical projects that strengthen my engineering skills.
 
 ---
 
-⭐ Thanks for visiting my profile!
+## 👨‍💻 About Me
 
-**Keep Learning | Keep Building | Keep Growing 🚀**
+- ☁️ Interested in Cloud Computing and AWS.
+- 🔧 Learning Infrastructure as Code using Terraform.
+- 🐳 Exploring Docker and Kubernetes.
+- ⚙️ Working with Jenkins and CI/CD automation.
+- 🐍 Practicing Python for scripting and automation.
+- 🤖 Exploring Generative AI and Machine Learning.
+- 📚 Continuously learning and building hands-on projects.
+
+---
+
+## 🛠️ Technical Skills
+
+### Cloud & DevOps
+- AWS
+- Docker
+- Kubernetes
+- Jenkins
+- Terraform
+- Git & GitHub
+- Linux
+
+### Programming & Scripting
+- Python
+- SQL
+- Bash (learning)
+
+### Data & AI
+- Machine Learning
+- Generative AI
+- Exploratory Data Analysis
+- Power BI
+- MySQL
+
+---
+
+## 🚀 Featured Projects
+
+Here are some of my learning and development repositories:
+
+| Project | Description |
+|---|---|
+| [Docker App](https://github.com/Darbar7/docker-app) | Docker application and containerization practice |
+| [Kubernetes](https://github.com/Darbar7/Kubernetes) | Kubernetes deployment and configuration examples |
+| [Terraform](https://github.com/Darbar7/Terraform) | Infrastructure as Code practice |
+| [Jenkins Shared Library](https://github.com/Darbar7/jenkins-shared-library) | Jenkins pipeline automation exploration |
+| [Python](https://github.com/Darbar7/python) | Python programming and practice |
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Darbar7&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Darbar7&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+## 🌱 Currently Learning
+
+- AWS Cloud Architecture
+- Advanced Kubernetes
+- Terraform Automation
+- CI/CD Pipeline Development
+- DevOps Monitoring and Observability
+- Python Automation
+
+---
+
+## 🤝 Connect With Me
+
+- **GitHub:** [@Darbar7](https://github.com/Darbar7)
+
+---
+
+### 💡 My Philosophy
+
+"Learn continuously, build consistently, automate everything possible, and never stop improving."
+
+⭐ Thanks for visiting my GitHub profile!
