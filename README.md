@@ -227,3 +227,9 @@ I'm always interested in learning, collaborating, sharing ideas, and connecting 
 <p align="center">
   ⭐ Thanks for visiting my GitHub profile!
 </p>
+
+## 🚀 Live Data & AI Applications
+
+My data analytics and machine learning projects are deployed using **Streamlit Community Cloud**.
+
+🔗 [View my Streamlit workspace](https://share.streamlit.io/)
