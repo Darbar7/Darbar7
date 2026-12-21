@@ -155,6 +155,11 @@ Exploring resilient cloud architecture and disaster recovery.
 - Interactive model predictions.
 
 ---
+## 🎮 Play My Tech Portfolio Quest
+
+Explore Cloud, DevOps, Data and AI through interactive challenges.
+
+[🚀 Play the Game](https://darbar7.github.io/tech-portfolio-quest/)
 
 ## 📈 GitHub Statistics
 
